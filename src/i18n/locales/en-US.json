@@ -1,0 +1,121 @@
+{
+  "app": {
+    "title": "Total Compensation Calculator",
+    "subtitle": "Job Offer Comparison"
+  },
+  "navigation": {
+    "calculator": "Calculator",
+    "comparison": "Comparison",
+    "addOffer": "Add Offer"
+  },
+  "offer": {
+    "name": "Offer Name",
+    "contractType": "Contract Type",
+    "currency": "Currency",
+    "clt": "CLT",
+    "pj": "PJ"
+  },
+  "remuneration": {
+    "direct": "Direct Remuneration",
+    "indirect": "Indirect Benefits",
+    "deferred": "Deferred Remuneration",
+    "total": "Total Remuneration",
+    "monthlySalary": "Monthly Salary",
+    "vacationDaysPerYear": "Vacation Days per Year"
+  },
+  "benefits": {
+    "voucherTransport": "Transport Voucher (monthly)",
+    "voucherMeal": "Meal Voucher (monthly)",
+    "fgts": "FGTS (CLT)",
+    "privatePrevidencePercentage": "Private Pension (%)",
+    "privatePrevidenceMatch": "Company Match (%)",
+    "childcareAllowance": "Childcare Allowance (monthly)",
+    "healthPlanValue": "Health Plan Value (company)",
+    "healthPlanEmployeeCost": "Employee Cost (company)",
+    "stockBonus": "Stock Bonus (annual)",
+    "otherBonusMonthly": "Other Bonus (monthly)"
+  },
+  "deferred": {
+    "stockOptionsValue": "Stock Options Value",
+    "stockOptionsYearsVesting": "Vesting Years",
+    "retentionBonusValue": "Retention Bonus Value",
+    "retentionBonusMonths": "Retention Months",
+    "signingBonusValue": "Signing Bonus",
+    "fgtsMultaPenaltyYears": "Years for FGTS Penalty"
+  },
+  "workCosts": {
+    "title": "Work Associated Costs",
+    "presentialDaysPerWeek": "Presential Days per Week",
+    "transportMonthly": "Extra Transport (monthly)",
+    "extraMealMonthly": "Extra Meal (monthly)",
+    "clothingMonthly": "Clothing (monthly)"
+  },
+  "qualitative": {
+    "title": "Qualitative Factors",
+    "scheduleFlexibility": "Schedule Flexibility",
+    "remoteWork": "Work Location (Remote/Access)",
+    "culture": "Culture & Environment",
+    "companySize": "Company Size",
+    "learningGrowth": "Learning & Growth",
+    "workLifeBalance": "Work/Life Balance",
+    "pros": "Pros",
+    "cons": "Cons",
+    "commuteDaysPerWeek": "Commute Days per Week",
+    "commuteMinutesDaily": "Daily Commute Time (min)"
+  },
+  "pj": {
+    "effectiveTaxPercentage": "Effective Tax Percentage (%)",
+    "accountingCostMonthly": "Accounting Cost (monthly)"
+  },
+  "results": {
+    "grossAnnualSalary": "Gross Annual Salary",
+    "netAnnualSalary": "Net Annual Salary",
+    "netMonthlySalary": "Net Monthly Salary",
+    "freeLiquidNetAnnual": "💰 Free Liquid Net Annual",
+    "freeLiquidNetMonthly": "💰 Free Liquid Net Monthly",
+    "totalTaxes": "Total Taxes",
+    "directRemuneration": "Direct Remuneration",
+    "indirectBenefits": "Indirect Benefits",
+    "deferredRemuneration": "Deferred Remuneration",
+    "workCosts": "Work Costs",
+    "commuteTimeAnnual": "Annual Commute Time (hours)",
+    "commuteDaysEquivalent": "Equivalent Commute Days",
+    "qualitativeScore": "Qualitative Score",
+    "fgtsAnnual": "Annual FGTS",
+    "inssAnnual": "Annual INSS",
+    "irpfAnnual": "Annual IRPF",
+    "pjTaxesAnnual": "Annual PJ Taxes"
+  },
+  "comparison": {
+    "title": "Offer Comparison",
+    "offer1": "Offer 1",
+    "offer2": "Offer 2",
+    "difference": "Difference",
+    "percentChange": "% Change",
+    "freeLiquidComparison": "💰 Free Liquid Net Comparison",
+    "grossComparison": "Gross Salary Comparison",
+    "netComparison": "Net Salary Comparison",
+    "higherIs": "Higher is better",
+    "lowerIs": "Lower is better"
+  },
+  "forms": {
+    "addOffer": "Add Offer",
+    "editOffer": "Edit Offer",
+    "deleteOffer": "Delete Offer",
+    "calculate": "Calculate",
+    "save": "Save",
+    "cancel": "Cancel",
+    "required": "Required field"
+  },
+  "currency": {
+    "BRL": "Real (R$)",
+    "USD": "US Dollar (US$)",
+    "EUR": "Euro (€)"
+  },
+  "validation": {
+    "invalidNumber": "Must be a valid number",
+    "positiveNumber": "Must be greater than 0",
+    "selectOption": "Select an option",
+    "maxPercentage": "Must be between 0 and 100%"
+  }
+}

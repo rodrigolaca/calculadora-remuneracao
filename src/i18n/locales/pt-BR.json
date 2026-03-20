@@ -1,0 +1,161 @@
+{
+  "app": {
+    "title": "Calculadora de Remuneração Total",
+    "subtitle": "Comparação de Ofertas de Emprego",
+    "loading": "Carregando...",
+    "noOffers": "Nenhuma oferta criada ainda",
+    "noOffersDescription": "Crie sua primeira oferta para começar",
+    "selectOffers": "Visualize e compare suas ofertas"
+  },
+  "navigation": {
+    "calculator": "Calculadora",
+    "comparison": "Comparação",
+    "addOffer": "Adicionar Oferta"
+  },
+  "offer": {
+    "name": "Nome da Oferta",
+    "contractType": "Tipo de Contrato",
+    "currency": "Moeda",
+    "clt": "CLT",
+    "pj": "PJ"
+  },
+  "remuneration": {
+    "direct": "Remuneração Direta",
+    "indirect": "Benefícios Indiretos",
+    "deferred": "Remuneração Diferida",
+    "total": "Remuneração Total",
+    "monthlySalary": "Salário Mensal",
+    "vacationDaysPerYear": "Dias de Férias por Ano"
+  },
+  "benefits": {
+    "vouchersTickets": "Vouchers e Tickets",
+    "wellbeing": "Bem-estar",
+    "childcare": "Cuidados Infantis",
+    "voucherTransport": "Vale Transporte (mensal)",
+    "voucherMeal": "Vale Refeição (mensal)",
+    "fgts": "FGTS (CLT)",
+    "privatePrevidencePercentage": "Previdência Privada (%)",
+    "privatePrevidenceMatch": "Match da Empresa (%)",
+    "childcareAllowance": "Auxílio Creche (mensal)",
+    "healthPlanValue": "Valor do Plano de Saúde (empresa)",
+    "healthPlanEmployeeCost": "Custo do Funcionário (empresa)",
+    "dentalInsurance": "Seguro Odontológico (mensal)",
+    "odontologicalInsurance": "Seguro Odontológico (mensal)"
+  },
+  "deferred": {
+    "bonus": "Bônus e Incentivos",
+    "signingBonus": "Bônus de Assinatura",
+    "cashBonus": "Bônus em Dinheiro (anual)",
+    "equityBonus": "Bônus em Ações (anual)",
+    "stockOptions": "Stock Options",
+    "stockOptionsValue": "Valor de Stock Options",
+    "stockOptionsYearsVesting": "Anos de Vesting",
+    "retentionBonus": "Bônus de Retenção",
+    "retentionBonusValue": "Valor do Bônus de Retenção",
+    "retentionBonusMonths": "Meses de Retenção",
+    "signingBonusValue": "Bônus de Assinatura",
+    "fgtsMultaPenaltyYears": "Anos para FGTS Multa"
+  },
+  "workCosts": {
+    "title": "Custos Associados ao Trabalho",
+    "presentialDaysPerWeek": "Dias Presenciais por Semana",
+    "transportMonthly": "Transporte Extra (mensal)",
+    "extraMealMonthly": "Alimentação Extra (mensal)",
+    "clothingMonthly": "Vestuário (mensal)"
+  },
+  "qualitative": {
+    "title": "Fatores Qualitativos",
+    "scheduleFlexibility": "Flexibilidade de Horários",
+    "remoteWork": "Local de Trabalho (Remoto/Acesso)",
+    "culture": "Ambiente e Cultura",
+    "companySize": "Tamanho da Empresa",
+    "learningGrowth": "Crescimento e Aprendizado",
+    "workLifeBalance": "Equilíbrio Vida/Trabalho",
+    "pros": "Prós",
+    "cons": "Contras",
+    "otherPros": "Outros Prós",
+    "otherCons": "Outros Contras",
+    "commuteDaysPerWeek": "Dias de Deslocamento por Semana",
+    "commuteMinutesDaily": "Tempo de Deslocamento Diário (min)",
+    "proOptions": {
+      "anniversary": "Day off aniversário",
+      "lifeInsurance": "Seguro de vida",
+      "coursesAid": "Auxílio cursos/certificações",
+      "gym": "Plano de academia",
+      "homeOfficeAid": "Auxílio home office",
+      "equipment": "Equipamentos fornecidos",
+      "extendedLeave": "Licença estendida",
+      "psychologicalSupport": "Apoio psicológico",
+      "conferences": "Eventos/conferências"
+    },
+    "conOptions": {
+      "heavyWorkload": "Alta carga de trabalho",
+      "overtimeCulture": "Cultura de horas extras",
+      "weakLeadership": "Liderança fraca",
+      "noGrowth": "Falta de crescimento",
+      "politicalEnvironment": "Ambiente político",
+      "highTurnover": "Alta rotatividade"
+    }
+  },
+  "pj": {
+    "effectiveTaxPercentage": "Percentual de Imposto Efetivo (%)",
+    "accountingCostMonthly": "Custo de Contabilidade (mensal)"
+  },
+  "results": {
+    "grossAnnualSalary": "Salário Bruto Anual",
+    "netAnnualSalary": "Salário Líquido Anual",
+    "netMonthlySalary": "Salário Líquido Mensal",
+    "freeLiquidNetAnnual": "💰 Salário Líquido Livre Anual",
+    "freeLiquidNetMonthly": "💰 Salário Líquido Livre Mensal",
+    "totalTaxes": "Impostos Totais",
+    "directRemuneration": "Remuneração Direta",
+    "indirectBenefits": "Benefícios Indiretos",
+    "deferredRemuneration": "Remuneração Diferida",
+    "workCosts": "Custos do Trabalho",
+    "commuteTimeAnnual": "Tempo de Deslocamento Anual (horas)",
+    "commuteDaysEquivalent": "Dias Equivalentes de Deslocamento",
+    "qualitativeScore": "Score Qualitativo",
+    "fgtsAnnual": "FGTS Anual",
+    "inssAnnual": "INSS Anual",
+    "irpfAnnual": "IRPF Anual",
+    "pjTaxesAnnual": "Impostos PJ Anuais"
+  },
+  "comparison": {
+    "title": "Comparação de Ofertas",
+    "compare": "Comparar Ofertas",
+    "selectTwoOffers": "Você selecionou 2 ofertas. Compare-as para ver as diferenças.",
+    "offer1": "Oferta 1",
+    "offer2": "Oferta 2",
+    "difference": "Diferença",
+    "percentChange": "% Mudança",
+    "freeLiquidComparison": "Comparação 💰 Salário Líquido Livre",
+    "grossComparison": "Comparação Salário Bruto",
+    "netComparison": "Comparação Salário Líquido",
+    "higherIs": "Maior é melhor",
+    "lowerIs": "Menor é melhor"
+  },
+  "forms": {
+    "addOffer": "Adicionar Oferta",
+    "editOffer": "Editar Oferta",
+    "deleteOffer": "Deletar Oferta",
+    "delete": "Deletar",
+    "view": "Visualizar",
+    "previous": "Anterior",
+    "next": "Próximo",
+    "calculate": "Calcular",
+    "save": "Salvar",
+    "cancel": "Cancelar",
+    "required": "Campo obrigatório"
+  },
+  "currency": {
+    "BRL": "Real (R$)",
+    "USD": "Dólar (US$)",
+    "EUR": "Euro (€)"
+  },
+  "validation": {
+    "invalidNumber": "Deve ser um número válido",
+    "positiveNumber": "Deve ser um número maior que 0",
+    "selectOption": "Selecione uma opção",
+    "maxPercentage": "Deve ser entre 0 e 100%"
+  }
+}
