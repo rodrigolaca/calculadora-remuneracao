@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 💰 Calculadora de Remuneração Total - Total Compensation Calculator
 
 A comprehensive web application for calculating, normalizing, and comparing total annual compensation across different job offers, considering direct remuneration, indirect benefits, deferred remuneration, work-associated costs, and qualitative factors.
@@ -242,3 +243,7 @@ Report issues or suggest features by reviewing the PRD (Product Requirements Doc
 **Built with ❤️ to help you make better job offer decisions.**
 
 *Designed to be realistic, standardized, and decision-oriented.*
+=======
+# calculadora-remuneracao
+Calculadora de remuneração e comparção de salários
+>>>>>>> 11f53f30b3cb24cc5d01ca4dc533f831004ef9ae
